@@ -1,28 +1,19 @@
 ---
-name: roblox-in-this-town
-description: Know-how and workflow for making viral-quality vertical (9:16) narrated Roblox story shorts ("In this town, ..." and similar) with Claude driving Roblox Studio over MCP - what goes viral and what does not (measured), how to build places, characters, faces, acting, camera moves, effects, voice, captions and quality checks, and the known pitfalls with their fixes. Use when the user wants to make Roblox story videos, an "In this town" short, a Roblox TikTok/YouTube Short with narration, or asks how such videos are made. The user brings the story and their style; this skill gives the technical foundation and measured defaults so the production does not hold the story back.
----
+**Description:** Practical guidance for creating polished, vertical 9:16 Roblox story shorts with narration, including “In this town…” style videos. Covers measured patterns in popular videos, building locations and characters, facial expressions, acting, camera work, effects, voice-over, captions, quality review, and troubleshooting. Use it when someone wants help creating a Roblox story short or understanding how these videos are made. The user supplies the story and creative direction; this skill provides production guidance without getting in the story’s way.
 
-# Roblox story shorts ("In this town, ...")
+# Making Roblox Story Shorts
 
-This skill is knowledge and a workflow, not a template. It tells you what viral Roblox story shorts have in common, what to avoid,
-how to build every piece, and where things silently go wrong. You build the user's own tools, places, characters and faces with them,
-in their style. Nothing here should make two users' videos look the same.
+This is a guide and production process, not a fixed project template. It explains patterns found in successful Roblox shorts, common mistakes, how to make each production element, and how to spot problems. Build the tools, locations, characters, and faces around each creator’s own style so different videos still feel individual.
 
 ## Principles
-1. **The story is king.** Hits share a production baseline (`references/viral_patterns.md`); the story decides. Protect the baseline, help
-   sharpen the story, never replace the user's idea with your own.
-2. **The voice is the clock.** Script -> voice -> word times -> every event anchored to a spoken word.
-3. **Places, not shots, and places full of their people.** Few places, revisited; each place has the people who belong there; cut only for a
-   reason. The tested default camera travels through a place like a player camera (wide lens, above head height); other camera styles are
-   in `references/styles.md`.
-4. **Look before you show.** Stills of every camera position, the first 3 s as a 0.25 s strip, faces at full size. The camera inside a tree,
-   a wall or a person, and faces turned away from the camera (profile, backs of heads), are the most common failures.
-5. **One place first.** Build and render place 1 (5-15 s), get the user's yes, then the rest. Change one thing at a time.
-6. **Readable beats busy, and surprising beats flat.** In every style the viewer must see at once who, where and what happens. Within that,
-   stage each sentence as boldly as it allows: bigger, funnier, stranger (`references/directing.md`). Never add story the script does not
-   have. Random extras, effects and cuts that serve nothing made the author's test videos worse.
-7. **Never upload images to Roblox without the user's consent, never use other creators' images, characters, scripts or videos.**
+
+1. **Keep the story in charge.** Use the production baseline described in `references/viral_patterns.md` as a guide, while protecting and strengthening the user’s idea.
+2. **Use narration to time the video.** Start with the script, then the voice recording, then word timings. Anchor each event to the spoken words.
+3. **Build places full of people.** Reuse a small number of locations and include the people who belong in each one. Cut only when there’s a reason. The tested default camera moves through the scene like a player, with a wide lens and an angle slightly above head height. See `references/styles.md` for other camera approaches.
+4. **Preview before presenting.** Inspect stills from every camera position, the opening three seconds as a 0.25-second image strip, and faces at full size. Check for cameras inside objects or characters, and for faces turned away from the camera.
+5. **Test one location first.** Build and render one location for 1–5 seconds, get the user’s approval, and only then build the rest. Change one thing at a time.
+6. **Make each moment clear and memorable.** Viewers should quickly understand who is present, where they are, and what is happening. Use big, surprising moments where the story supports them, and keep quiet moments simple. Don’t add story details the script doesn’t contain. Extra effects and cuts that don’t serve the story weakened the creator’s test videos.
+7. **Respect other creators’ work.** Don’t upload images to Roblox without the user’s consent, and don’t use another creator’s images, characters, scripts, or videos.
 
 ## What is fixed and what is free
 Keep these three layers apart, also when you talk to the user:
